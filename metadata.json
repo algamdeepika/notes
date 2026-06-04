@@ -1,0 +1,6 @@
+{
+  "name": "Simple Notes",
+  "description": "A full-stack notes application with text writing, categorization, search, and persistent database storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

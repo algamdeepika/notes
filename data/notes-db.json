@@ -1,0 +1,28 @@
+[
+  {
+    "id": "welcome-note",
+    "title": "📌 Welcome to Simple Notes!",
+    "content": "This is a full-stack Note-taking Application designed with React, Tailwind CSS, and a persistent server-side API.\n\nHere is how the request-response cycle works:\n1. Your browser makes a request (GET/POST/PUT/DELETE) to this Express backend.\n2. The server processes the request, safely reads or writes to the database file, and sends back structured JSON data.\n3. The React app updates state dynamically and renders changes with beautiful frame-rate independent animations.\n\nTry writing a new note, applying color themes, pinning important info, or editing tags!",
+    "color": "indigo",
+    "tags": [
+      "Guide",
+      "Architecture"
+    ],
+    "isPinned": true,
+    "createdAt": "2026-06-04T03:52:07.866Z",
+    "updatedAt": "2026-06-04T03:52:07.866Z"
+  },
+  {
+    "id": "features-note",
+    "title": "💡 Interactive Features Tour",
+    "content": "Explore the different capabilities on this page:\n\n• **Color Themes**: Select from Amber, Slate, Indigo, Emerald, or Rose to keep your dashboard visually distinct.\n• **Filter & Search**: Type keywords or click tags to filter your list instantly.\n• **Dynamic Sorting**: Arrange thoughts by latest updates or name.",
+    "color": "emerald",
+    "tags": [
+      "Tips",
+      "Interactive"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-06-04T04:52:07.866Z",
+    "updatedAt": "2026-06-04T04:52:07.866Z"
+  }
+]
